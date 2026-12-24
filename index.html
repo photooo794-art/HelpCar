@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#111a29">
+  <link rel="icon" href="logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="catalog.css">
+  <title>HelpCar</title>
+</head>
+<body>
+  <header class="topbar"><div class="shell header-inner">
+    <a class="brand" href="index.html"><img src="logo.svg" alt=""><span>Help<span class="accent">Car</span></span></a>
+    <span class="brand-caption" data-i18n="directory"></span>
+    <div class="header-actions">
+      <select id="language" aria-label="Language"><option value="uk">Українська</option><option value="pl">Polski</option><option value="ru">Русский</option><option value="en">English</option></select>
+      <button id="account" class="button ghost"></button>
+    </div>
+  </div></header>
+  <main id="home-view">
+    <section class="hero"><div class="hero-photo"></div><div class="shell hero-inner">
+      <div class="eyebrow"><span class="pulse"></span><span data-i18n="eyebrow"></span></div>
+      <h1 data-i18n="headline"></h1><p data-i18n="subhead"></p>
+    </div></section>
+    <div class="shell content">
+      <form class="search-panel" id="search-form" action="index.html" method="get" target="_blank" rel="noopener">
+        <label class="search-field"><span class="field-body"><span data-i18n="service"></span><input id="query" type="search" data-placeholder="searchPlaceholder"></span></label>
+        <label class="search-field city-field"><span class="field-body"><span data-i18n="city"></span><input id="city" list="cities" autocomplete="off" data-placeholder="cityPlaceholder"><datalist id="cities"></datalist></span></label>
+        <label class="search-field radius-field"><span class="field-body"><span data-i18n="radius"></span><select id="radius"><option value="5">5 km</option><option value="10" selected>10 km</option><option value="25">25 km</option><option value="50">50 km</option></select></span></label>
+        <button class="button primary search-button" type="submit" data-i18n="find"></button>
+        <button class="location-button" id="locate" type="button" data-i18n="locate"></button>
+      </form>
+      <section id="categories" class="categories"><div class="section-heading"><div><div class="kicker" data-i18n="explore"></div><h2 data-i18n="categories"></h2></div></div><div id="category-grid" class="category-grid"></div></section>
+      <section id="listings" class="listings"><div class="section-heading listing-heading"><div><div class="kicker" data-i18n="market"></div><h2 id="listing-title"></h2><p id="result-count" class="muted" aria-live="polite"></p></div><button id="create" class="button primary" data-i18n="create"></button></div>
+        <div id="mode-note" class="mode-note" hidden></div><div id="listing-grid" class="listing-grid"></div>
+      </section>
+    </div>
+  </main>
+  <main id="detail-view" class="shell detail-view" hidden><a class="back-link" href="index.html" data-i18n="backHome"></a><div id="detail-content"></div></main>
+  <footer><div class="shell"><span>HelpCar © 2026</span><a href="https://commons.wikimedia.org/wiki/File:Mechanic_repairing_car_engine.jpg" target="_blank" rel="noopener" id="photo-credit"></a></div></footer>
+  <dialog id="modal"><div class="modal-inner"><button id="close-modal" class="close" aria-label="Close">×</button><div id="modal-content"></div></div></dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script src="config.js"></script><script src="catalog.js"></script>
+</body>
+</html>

@@ -1,0 +1,57 @@
+[hidden]{display:none!important}
+.brand-caption{color:#aab6c6;font-size:13px;border-left:1px solid #39465a;padding-left:18px}
+.header-inner{gap:18px}
+#language{background:#202c3d;color:#fff;border:1px solid #364357;border-radius:10px;padding:10px;max-width:145px}
+.hero{background:#172438}
+.hero-photo{position:absolute;inset:0;background:linear-gradient(90deg,#142033 0%,rgba(20,32,51,.94) 30%,rgba(20,32,51,.42) 65%,rgba(20,32,51,.08) 100%),url('engine.jpg') center 48%/cover}
+.hero-inner{min-height:320px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:28px 0 57px}
+.hero h1{max-width:620px;margin:17px 0 10px;font-size:clamp(38px,5vw,68px)}
+.hero p{max-width:500px}
+.search-panel{display:grid;grid-template-columns:1.5fr 1fr .65fr auto;gap:8px;padding:15px;margin-top:-30px}
+.search-field,.city-field{padding:5px 12px;border:0;border-right:1px solid var(--line);min-width:0}
+.field-body input,.field-body select{padding:5px 0}
+.search-button{padding:13px 22px}
+.location-button{grid-column:1/-1;justify-self:start;background:none;border:0;color:#a33b16;font-size:13px;font-weight:700;padding:4px 12px}
+.category-card{min-height:108px}
+.listing-card{padding:0;overflow:hidden;gap:0;display:flex;flex-direction:column}
+.listing-image{display:block;width:100%;height:175px;object-fit:cover;background:#e6eaf0}
+.image-fallback{height:175px;background:linear-gradient(0deg,#17243830,#17243830),url('workshop.jpg') center/cover}
+.card-body{padding:18px;display:flex;flex-direction:column;gap:10px;flex:1}
+.listing-card .card-bottom{margin-top:auto}
+.listing-link:hover h3,.back-link:hover{color:#b8441c}
+.image-fallback{height:175px;background:#e8edf3 url('logo.svg') center 40%/48px no-repeat;position:relative}
+.image-fallback:after{content:attr(aria-label);position:absolute;bottom:12px;left:0;right:0;text-align:center;color:#566578;font-size:12px}
+.category-symbol{display:grid;place-items:center;width:37px;height:37px;border-radius:10px;background:#fff0e9;color:#b7451d;font-size:22px}
+.listing-link{display:block}
+.detail-view{padding:28px 0 48px;min-height:65vh}
+.back-link{display:inline-block;font-weight:700;color:#a33b16;margin-bottom:20px}
+.detail-layout{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(260px,.8fr);gap:22px;align-items:start}
+.detail-panel,.detail-info{background:white;border:1px solid var(--line);border-radius:18px;padding:22px}
+.detail-panel h1{font-size:clamp(28px,4vw,48px);letter-spacing:-1.5px;margin:12px 0}
+.detail-panel p{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.6;color:var(--muted)}
+.gallery-main{width:100%;max-height:440px;object-fit:cover;border-radius:12px;display:block}
+.gallery-thumbs,.photo-previews{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+.gallery-thumbs button,.photo-previews button{border:1px solid #ccd4df;background:white;border-radius:8px;padding:3px}
+.gallery-thumbs img,.photo-previews img{width:65px;height:50px;object-fit:cover;border-radius:5px;display:block}
+.detail-info .button{width:100%;margin-top:12px}
+.detail-info .price{font-size:32px}
+.photo-previews button{position:relative}
+.photo-previews span{position:absolute;right:0;top:0;background:#111a29;color:white;border-radius:50%;width:19px;height:19px}
+.form-stack .location-tools{display:flex;gap:8px;flex-wrap:wrap}
+.form-stack .location-tools .button{width:auto;font-size:12px;min-height:34px;padding:8px 10px}
+.coordinates{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.results-view .hero,.results-view .categories{display:none}
+.results-view .search-panel{margin-top:24px}
+.mode-note{background:#eef3f8;border-color:#d6e0ea;color:#42566e}
+@media(max-width:700px){
+  .brand-caption{display:none}
+  .header-inner{gap:8px}
+  .search-panel{grid-template-columns:1fr 1fr}
+  .search-field:first-child{grid-column:1/-1}
+  .search-field,.city-field{border:0;border-bottom:1px solid var(--line)}
+  .search-button{grid-column:1/-1}
+  .hero-inner{min-height:270px;padding-bottom:48px}
+  .hero-photo{background:linear-gradient(90deg,#142033e8,#14203388),url('engine.jpg') center/cover}
+  .detail-layout{grid-template-columns:1fr}
+  #language{max-width:104px;font-size:12px;padding:8px 4px}
+}
